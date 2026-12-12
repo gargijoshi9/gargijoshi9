@@ -14,6 +14,12 @@
 <rect x="700" y="72" width="3" height="3" fill="#57606a"><animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="1.7s" repeatCount="indefinite"/></rect>
 <rect x="820" y="90" width="3" height="3" fill="#57606a"><animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="1s" repeatCount="indefinite"/></rect>
 <line x1="0" y1="158" x2="894" y2="158" stroke="#d0d7de" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="750" y="140" width="3" height="3" fill="#e8590c"/>
+<rect x="753" y="143" width="3" height="3" fill="#e8590c"/>
+<rect x="750" y="146" width="12" height="3" fill="#e3b341"/>
+<rect x="750" y="149" width="12" height="3" fill="#e3b341"/>
+<rect x="750" y="152" width="12" height="3" fill="#e3b341"/>
+<rect x="753" y="155" width="9" height="3" fill="#e3b341"/>
 <rect x="54" y="118" width="80" height="40" fill="none" stroke="#d0d7de" stroke-width="2"/>
 <line x1="54" y1="118" x2="94" y2="106" stroke="#d0d7de" stroke-width="2"/>
 <g transform="translate(430,0)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;52 -10;52 0;52 0;0 0" keyTimes="0;0.660;0.690;0.780;0.860;1" dur="32s" begin="0s" repeatCount="indefinite"/><rect x="12" y="122" width="12" height="6" fill="#8250df"/><rect x="6" y="128" width="24" height="6" fill="#8250df"/><rect x="0" y="134" width="12" height="6" fill="#8250df"/><rect x="18" y="134" width="18" height="6" fill="#8250df"/><rect x="0" y="140" width="24" height="6" fill="#8250df"/><rect x="30" y="140" width="6" height="6" fill="#8250df"/><rect x="6" y="146" width="24" height="6" fill="#8250df"/><rect x="12" y="152" width="12" height="6" fill="#8250df"/></g></g>
