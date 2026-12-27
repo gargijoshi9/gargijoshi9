@@ -47,123 +47,144 @@ Pre-final-year B.Tech IT student at PICT Pune, pursuing a Minor in Finance with 
 * Contributed **2 pull requests** that were merged into production repositories.
 
 
+## Featured Projects
+
+### MuleRadar — Explainable AI for Financial Fraud Detection
+[GitHub](https://github.com/gargijoshi9/BOI) · *Bank of India Hackathon 2026 — Grand Finalist, Top 31 Nationwide*
+
+**Stack:** Python, XGBoost, LightGBM, CatBoost, Isolation Forest, SHAP, FastAPI
+
+- Co-developed a fraud detection system for 9,082 accounts, of which only **0.89%** were money mules.
+- Reduced 3,861 features to 72 and trained an ensemble reaching **0.9802 ROC-AUC and 0.7966 PR-AUC**.
+- Integrated SHAP explanations and an investigator copilot to support human review of suspicious accounts.
+
+### Glucose Forecasting — Wearable Sensor Data Research
+[GitHub](https://github.com/gargijoshi9/bg-forecasting) · *Ongoing independent research*
+
+**Stack:** Python, XGBoost, Scikit-learn, Pandas, NumPy
+
+- Developed a forecasting pipeline using **142,511 sensor readings** to predict glucose 30, 60 and 120 minutes ahead.
+- Benchmarked Ridge, XGBoost and baseline models, achieving **17% and 19% lower prediction error** at 30 and 60 minutes, respectively.
+- Used chronological validation and 14 automated tests to prevent data leakage and evaluate the contribution of additional features.
+
+*Personal glucose sensor data is private and is not included in public project materials.*
+
+### VIGIL — AI-Assisted Medical Image Triage
+*Research prototype · December 2026*
+
+**Stack:** Python, DenseNet121, ResNet50, Grad-CAM, FastAPI, PostgreSQL
+
+- Built a chest X-ray triage research prototype combining model predictions, uncertainty checks and visual explanations.
+- Investigated why the original confidence gate rejected all 500 evaluation cases, then tested model-specific pneumothorax thresholds.
+- In an offline replay of **500 chest X-rays**, 96 cases met the calibrated eligibility criteria for a bounded prioritization policy.
+
+*Research evaluation only; not a clinically validated or deployed medical system.*
+
+### Nexus Ops — Multi-Tenant Enterprise Portal
+[GitHub](https://github.com/gargijoshi9/unified-workspace) · [Live Demo](https://unified-workspace.vercel.app/)
+
+**Stack:** Next.js, TypeScript, PostgreSQL, Prisma, Redis, NextAuth
+
+- Independently built an enterprise portal with **25+ API endpoints** for support tickets, code reviews and team management.
+- Implemented five-role access control, tenant-scoped authorization, secure invitations and Redis-backed session revocation.
+- Added an append-only audit log and **10 automated test suites covering 172 assertions** for security and tenant isolation.
+
+### ShopPilot AI — Intelligent Grocery Restocking Agent
+[GitHub](https://github.com/div-gul/paypal) · [Live Demo](https://shoppilot-naa4.onrender.com/)
+
+**Stack:** TypeScript, React, Node.js, Gemini API, SQLite, PayPal REST API
+
+- Co-developed a shopping assistant that plans restocking around household inventory, budget and preferences, with user approval before changes.
+- Compared prices and delivery fees across three simulated grocery stores, with checkout through **PayPal Sandbox**.
+- Implemented Google OAuth, account management, production security and Docker/Render deployment; the project passed **85 backend tests**.
+
+### MSME-360 — AI Business Automation SaaS
+[GitHub](https://github.com/reva-32/pbl_project) · [Live Demo](https://pbl-project-tan.vercel.app/)
+
+**Stack:** React, TypeScript, Node.js, MongoDB, Groq API, Tesseract OCR
+
+- Built OCR and LLM workflows that extract structured business records from invoices and receipts.
+- Developed a **RAG assistant** using Groq and MongoDB Vector Search to answer questions grounded in business documents.
+- Implemented tenant-specific data isolation and automated record synchronization with Google Sheets.
+
+### MediMitra — Medication & Caregiver Assistant
+[Live Demo](https://winter-hacks.vercel.app/) · *WeMakeDevs × AWS Winter Hackathon 2026*
+
+**Stack:** FastAPI, AWS Lambda, EventBridge, CloudWatch, Web Push
+
+- Co-developed a medication assistant for elderly users with dose tracking, spoken reminders, stock alerts and caregiver notifications.
+- Implemented a scheduled reminder worker using **AWS Lambda and EventBridge**, connected to a protected backend endpoint.
+- Deployed the application and verified scheduled reminder processing and browser push notifications end to end.
+
+---
+
+## More Projects
+
+| Project | What it does | Links |
+|---|---|---|
+| **Zippto — Night Owl** | Business analytics and store-level decision support. | [GitHub](https://github.com/gargijoshi9/zippto-night-owl) |
+| **QuantumLab** | Quantum learning platform with Qiskit simulations, interactive 3D visualizers and a grounded AI tutor. | [GitHub](https://github.com/DJ-007-WEB/Corkscrew_SIH26-QuantumLab) |
+| **ExoScope** | Machine learning pipeline for detecting and classifying exoplanet transits in TESS light curves. | [GitHub](https://github.com/gargijoshi9/exoplanet-detection) |
+| **MetricWatch** | Business metric anomaly detection using rolling baselines, z-scores and AI-generated alert summaries. | [GitHub](https://github.com/gargijoshi9/metricwatch) |
+| **CineMatch** | Semantic movie discovery using SentenceTransformers embeddings across 4,800+ titles. | [Live Demo](https://netfilx-movies-recommender.streamlit.app/) |
+
+---
+
 ## Technical Skills
 
 <div align="left">
 
-### Languages
+### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,java" alt="Python, C++, TypeScript, JavaScript, Java"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
 </p>
 
-### AI & Machine Learning
+### Machine Learning & Data Science
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch and Scikit-learn"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/XGBoost-306998?style=flat-square" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/LightGBM-4B8B3B?style=flat-square" alt="LightGBM"/>
+  <img src="https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square" alt="SHAP"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
 </p>
 
+Model evaluation · Feature engineering · Time-series forecasting · Statistical analysis · Inference benchmarking
+
+### AI & LLM Engineering
 <p>
-  <img src="https://img.shields.io/badge/XGBoost-306998?style=flat-square&logo=xgboost&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LightGBM-4B8B3B?style=flat-square&logo=lightgbm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-6C1F35?style=flat-square&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG-6C1F35?style=flat-square" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+  <img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square" alt="Groq API"/>
+  <img src="https://img.shields.io/badge/OCR-C08095?style=flat-square" alt="OCR"/>
+  <img src="https://img.shields.io/badge/INT8_Quantization-6C1F35?style=flat-square" alt="INT8 Quantization"/>
 </p>
 
-### Full-Stack Development
+Embeddings · Prompt design · Structured outputs · Schema validation · Rule-based guardrails
+
+### Full-Stack Engineering
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind" alt="React, Next.js, Node.js, Express, FastAPI, Tailwind CSS"/>
 </p>
 
-### Databases & Cloud
+REST APIs · Authentication · Multi-tenancy · Role-based access control · Automated testing
+
+### Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,sqlite" alt="PostgreSQL, MongoDB, MySQL, Redis, SQLite"/>
 </p>
 
-### Tools & Platforms
+### Cloud & Developer Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,netlify,linux" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,postman,linux" alt="AWS, Azure, Docker, Git, GitHub, Postman, Linux"/>
 </p>
+
+Claude Code · Antigravity · Vercel · Render
 
 </div>
-
-
-## Projects
-
-### MuleRadar — AI Mule Detection Platform
-[GitHub](https://github.com/gargijoshi9/BOI) · *BOI 2026 Hackathon Finalist, Top 31 Nationwide*
- 
-```yaml
-stack: Python, XGBoost, LightGBM, CatBoost, Isolation Forest, SHAP, FastAPI, React
-```
- 
-- Built a fraud detection system with a **4-member team** to flag money mule accounts; only **0.89%** of the 9,082 accounts were mules.
-- Cleaned the raw data, removed leaked columns, and cut **3,861 features to 72** with a 4-stage feature selection pipeline.
-- Combined XGBoost, LightGBM, CatBoost, and Isolation Forest into an ensemble, reaching **0.98 ROC-AUC** and **0.80 PR-AUC**.
-- Used **SHAP** to explain each flagged account, and built an **AI investigator copilot** that turns those explanations into audit-ready suspicious activity reports.
-### Nexus Ops — Multi-Tenant Enterprise Portal
-[GitHub](https://github.com/gargijoshi9/unified-workspace) · [Live Demo](https://unified-workspace.vercel.app/)
- 
-```yaml
-stack: Next.js, TypeScript, PostgreSQL, Prisma, Redis, NextAuth
-```
- 
-- Solo-built a portal where companies manage support tickets and code reviews, with **25+ API endpoints**.
-- Designed **5-role RBAC** with tenant-scoped queries, so no company can see another's data (**BOLA** protection).
-- Used **Redis** session versioning so one logout signs a user out of every device instantly.
-- Added an append-only audit log and **10 automated test suites (172 assertions)** covering tenant isolation, roles, and session security.
-### QuantumLab — Quantum Learning Platform
-[GitHub](https://github.com/DJ-007-WEB/Corkscrew_SIH26-QuantumLab) · *SIH 2026*
- 
-```yaml
-stack: Python, FastAPI, React, TypeScript, Qiskit, Three.js, LLM
-```
- 
-- Built a full-stack quantum learning platform with **Qiskit Aer (up to 8 qubits)**.
-- Created interactive **Three.js Bloch Sphere and Q-Sphere** visualizers with configurable shot sampling (128–8192).
-- Designed an **AI tutor** where Qiskit computes verified circuit facts before the LLM answers, with an offline fallback.
-- Added an adaptive assessment engine (IRT + BKT), JWT role-based login, and an instructor dashboard.
-### ExoScope — Exoplanet Transit Detection & Classification
-[GitHub](https://github.com/gargijoshi9/exoplanet-detection)
- 
-```yaml
-stack: Python, LightGBM, Scikit-learn, Pandas, NumPy, Lightkurve, Streamlit
-```
- 
-- Built an end-to-end ML pipeline to classify TESS star light curves as transits, eclipsing binaries, or other variability.
-- Preprocessed **158 light curves** (sigma-clipping, detrending) and engineered statistical and transit features.
-- Compared Random Forest and LightGBM with 5-fold CV; final model reached **73% held-out accuracy** on 3 classes.
-- Ran Box Least Squares transit searches and built a Streamlit dashboard for analysis.
-### MSME-360 — AI Business Automation SaaS
-[Live Demo](https://pbl-project-tan.vercel.app/)
- 
-```yaml
-stack: React, TypeScript, Node.js, MongoDB, Groq API, Tesseract.js
-```
- 
-- Built an AI platform that brings invoices, inventory, and finances into one dashboard for small businesses, deployed live on Render.
-- Added a **RAG chat** on MongoDB Vector Search and Groq LLMs, so owners can ask questions about their own documents.
-- Automated invoice and receipt intake with **OCR (Tesseract.js)** and LLM classification, flagging duplicate uploads.
-- Synced records to **Google Sheets** for SME clients.
-### MetricWatch — Business Metric Anomaly Monitoring
-[GitHub](https://github.com/gargijoshi9/metricwatch)
- 
-```yaml
-stack: Python, pandas, NumPy, LLM API, pytest
-```
- 
-- Built a pipeline that cleans business CSV/Excel data and flags unusual metric changes.
-- Detected anomalies with a **rolling 7-day baseline and z-scores**, with % change and configurable severity levels.
-- Linked co-occurring anomalies (traffic, conversion, revenue) into **one combined alert**.
-- Generated plain-language alert summaries with an LLM, backed by a rule-based fallback and email delivery.
-### CineMatch — Semantic Movie Discovery Engine
-[Live Demo](https://netfilx-movies-recommender.streamlit.app/)
- 
-```yaml
-stack: Python, SentenceTransformers, Scikit-learn, Pandas, Streamlit
-```
- 
-- Built a movie recommender over **4,800+ titles** that matches on plot and theme, using SentenceTransformers embeddings and cosine similarity.
-- Compressed a **23M+ cell similarity matrix** with BZ2 so the app fits free-tier cloud memory limits.
-- Added a **3-level fallback** for OMDb API rate limits, so posters keep loading instead of the app failing.
 
 ---
 
